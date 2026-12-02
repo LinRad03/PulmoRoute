@@ -28,3 +28,8 @@ checkpoints/
 *.sqlite*
 *.log
 *.zip
+
+# Manuscript figures and aggregate statistics curated for publication.
+!docs/manuscript/figures/*.png
+!docs/manuscript/results/manuscript/*.csv
+!docs/manuscript/results/ct-rate-validation/*.csv

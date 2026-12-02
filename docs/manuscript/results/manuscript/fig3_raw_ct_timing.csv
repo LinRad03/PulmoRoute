@@ -1,0 +1,4 @@
+combination,model,status,measurement_phase,batch_ct,model_seed,stage,cases,expected_patients,coverage,unit,scope,mean_seconds,SD_seconds,P50_seconds,P95_seconds,CT_per_second_serial,maximum_MiB,median_MiB
+AB,E0+E1,NOT_AVAILABLE,No accepted raw-CT batch located,,,,,,,,,,,,,,,
+ABD,ABD,MEASURED,primary_3arm_balanced,1,40,total_seconds,30,30,1,seconds,actual synchronized raw CT-to-18-scores wall time,3.957955040875822,1.592338097957806,2.994814390549436,6.143778575980104,0.2526557249065463,,
+ABCD,M2_FULL,MEASURED,primary_3arm_balanced,1,40,total_seconds,30,30,1,seconds,actual synchronized raw CT-to-18-scores wall time,3.985617733933032,1.584562761240487,3.068732942687348,6.190565550420433,0.2509021353167239,,

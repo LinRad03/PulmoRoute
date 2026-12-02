@@ -1,0 +1,8 @@
+track,model,stage,budget,split,policy,patients,reference_boxes,mean,CI95_low,CI95_high,conditional_on_fitted_runs,reference,display_model
+fewshot_v2,COLIPRI,S2,80,test,positive_top10,31,88,0.0128205128205128,0.0026054590570719,0.0284119106699751,True,"nonexhaustive2D; coarse-support containment, not3D/FROC",COLIPRI
+fewshot_v2,DALE_CT,S2,80,test,positive_top10,31,88,0.0012903225806451,0,0.0038709677419354,True,"nonexhaustive2D; coarse-support containment, not3D/FROC",DALE-CT
+fewshot_v2,E0,S2,80,test,positive_top10,31,88,0.0519602977667493,0.0258064516129032,0.0809677419354838,True,"nonexhaustive2D; coarse-support containment, not3D/FROC",A
+fewshot_v2,E1,S2,80,test,positive_top10,31,88,0.1614474772539288,0.09806451612903221,0.2354259718775847,True,"nonexhaustive2D; coarse-support containment, not3D/FROC",B
+fewshot_v2,E2,S2,80,test,positive_top10,31,88,0.021571546732837,0.0096774193548387,0.0353349875930521,True,"nonexhaustive2D; coarse-support containment, not3D/FROC",C
+fewshot_v2,E3,S2,80,test,positive_top10,31,88,0.2089826302729528,0.1193052109181141,0.3103225806451613,True,"nonexhaustive2D; coarse-support containment, not3D/FROC",D
+fewshot_v2,M2,S2,80,test,positive_top10,31,88,0.1577005789909015,0.08712158808933,0.2385624483043837,True,"nonexhaustive2D; coarse-support containment, not3D/FROC",PulmoRoute

@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg height="324pt" version="1.1" viewBox="0 0 518.740157 324" width="518.740157pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <title>Fig6_Training_data_and_matched_performance</title>
+ <metadata>
+  <rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Fig6_Training_data_and_matched_performance</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>PulmoRoute figure code</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linecap:butt;stroke-linejoin:round;}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324
+L 518.740157 324
+L 518.740157 0
+L 0 0
+z
+" style="fill:#ffffff;"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.862047 266.976
+L 171.702992 266.976
+L 171.702992 81.648
+L 23.862047 81.648
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path clip-path="url(#p57a4769d4c)" d="M 40.751521 266.976
+L 40.751521 81.648
+" style="fill:none;stroke:#e6ebed;stroke-linecap:square;stroke-width:0.55;"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path d="M 0 0
+L 0 2.2
+" id="mb402f99bf0" style="stroke:#52616a;stroke-width:0.65;"/>
+      </defs>
+      <g>
+       <use style="fill:#52616a;stroke:#52616a;stroke-width:0.65;" x="40.751521" xlink:href="#mb402f99bf0" y="266.976"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="fill:#52616a;font-family:Times New Roman;font-size:7.6px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 40.751521, 277.45325)" x="40.751521" y="277.45325">20k</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path clip-path="url(#p57a4769d4c)" d="M 98.586307 266.976
+L 98.586307 81.648
+" style="fill:none;stroke:#e6ebed;stroke-linecap:square;stroke-width:0.55;"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use style="fill:#52616a;stroke:#52616a;stroke-width:0.65;" x="98.586307" xlink:href="#mb402f99bf0" y="266.976"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="fill:#52616a;font-family:Times New Roman;font-size:7.6px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 98.586307, 277.45325)" x="98.586307" y="277.45325">100k</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path clip-path="url(#p57a4769d4c)" d="M 156.421093 266.976
+L 156.421093 81.648
+" style="fill:none;stroke:#e6ebed;stroke-linecap:square;stroke-width:0.55;"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use style="fill:#52616a;stroke:#52616a;stroke-width:0.65;" x="156.421093" xlink:href="#mb402f99bf0" y="266.976"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="fill:#52616a;font-family:Times New Roman;font-size:7.6px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 156.421093, 277.45325)" x="156.421093" y="277.45325">500k</text>
+     </g>
+    </g>
+    <g id="text_4">
+     <text style="fill:#212a31;font-family:Times New Roman;font-size:8.2px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 97.78252, 288.872813)" x="97.78252" y="288.872813">Reported count (log scale)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="LineCollection_1">
+    <path clip-path="url(#p57a4769d4c)" d="M 23.862047 110.800719
+L 41.86252 110.800719
+" style="fill:none;stroke:#b0c7bd;stroke-width:0.76;"/>
+   </g>
+   <g id="LineCollection_2">
+    <path clip-path="url(#p57a4769d4c)" d="M 23.862047 145.506337
+L 31.198069 145.506337
+" style="fill:none;stroke:#c1c6c9;stroke-width:0.76;"/>
+   </g>
+   <g id="LineCollection_3">
+    <path clip-path="url(#p57a4769d4c)" d="M 23.862047 180.211955
+L 49.751291 180.211955
+" style="fill:none;stroke:#c1c6c9;stroke-width:0.76;"/>
+   </g>
+   <g id="LineCollection_4">
+    <path clip-path="url(#p57a4769d4c)" d="M 23.862047 214.917573
+L 100.402487 214.917573
+" style="fill:none;stroke:#c1c6c9;stroke-width:0.76;"/>
+   </g>
+   <g id="LineCollection_5">
+    <path clip-path="url(#p57a4769d4c)" d="M 23.862047 249.623191
+L 160.934546 249.623191
+" style="fill:none;stroke:#c1c6c9;stroke-width:0.76;"/>
+   </g>
+   <g id="line2d_7">
+    <path clip-path="url(#p57a4769d4c)" d="M 23.862047 124.682966
+L 171.702992 124.682966
+" style="fill:none;stroke:#cbd3d7;stroke-linecap:square;stroke-width:0.62;"/>
+   </g>
+   <g id="line2d_8">
+    <path clip-path="url(#p57a4769d4c)" d="M 41.86252 110.800719
+" style="fill:none;stroke:#1f77b4;stroke-linecap:square;stroke-width:1.5;"/>
+    <defs>
+     <path d="M -0 3.712311
+L 3.712311 0
+L 0 -3.712311
+L -3.712311 -0
+z
+" id="m3990889a4f" style="stroke:#246349;stroke-linejoin:miter;stroke-width:0.9;"/>
+    </defs>
+    <g clip-path="url(#p57a4769d4c)">
+     <use style="fill:#246349;stroke:#246349;stroke-linejoin:miter;stroke-width:0.9;" x="41.86252" xlink:href="#m3990889a4f" y="110.800719"/>
+    </g>
+   </g>
+   <g id="line2d_9">
+    <path clip-path="url(#p57a4769d4c)" d="M 31.198069 145.506337
+" style="fill:none;stroke:#ff7f0e;stroke-linecap:square;stroke-width:1.5;"/>
+    <defs>
+     <path d="M 0 2.15
+C 0.570187 2.15 1.117097 1.923462 1.52028 1.52028
+C 1.923462 1.117097 2.15 0.570187 2.15 0
+C 2.15 -0.570187 1.923462 -1.117097 1.52028 -1.52028
+C 1.117097 -1.923462 0.570187 -2.15 0 -2.15
+C -0.570187 -2.15 -1.117097 -1.923462 -1.52028 -1.52028
+C -1.923462 -1.117097 -2.15 -0.570187 -2.15 0
+C -2.15 0.570187 -1.923462 1.117097 -1.52028 1.52028
+C -1.117097 1.923462 -0.570187 2.15 0 2.15
+z
+" id="meba00a157a" style="stroke:#52616a;stroke-width:0.9;"/>
+    </defs>
+    <g clip-path="url(#p57a4769d4c)">
+     <use style="fill:#ffffff;stroke:#52616a;stroke-width:0.9;" x="31.198069" xlink:href="#meba00a157a" y="145.506337"/>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <path clip-path="url(#p57a4769d4c)" d="M 49.751291 180.211955
+" style="fill:none;stroke:#2ca02c;stroke-linecap:square;stroke-width:1.5;"/>
+    <g clip-path="url(#p57a4769d4c)">
+     <use style="fill:#ffffff;stroke:#52616a;stroke-width:0.9;" x="49.751291" xlink:href="#meba00a157a" y="180.211955"/>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <path clip-path="url(#p57a4769d4c)" d="M 100.402487 214.917573
+" style="fill:none;stroke:#d62728;stroke-linecap:square;stroke-width:1.5;"/>
+    <g clip-path="url(#p57a4769d4c)">
+     <use style="fill:#ffffff;stroke:#52616a;stroke-width:0.9;" x="100.402487" xlink:href="#meba00a157a" y="214.917573"/>
+    </g>
+   </g>
+   <g id="line2d_12">
+    <path clip-path="url(#p57a4769d4c)" d="M 160.934546 249.623191
+" style="fill:none;stroke:#9467bd;stroke-linecap:square;stroke-width:1.5;"/>
+    <g clip-path="url(#p57a4769d4c)">
+     <use style="fill:#ffffff;stroke:#52616a;stroke-width:0.9;" x="160.934546" xlink:href="#meba00a157a" y="249.623191"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 23.862047 266.976
+L 171.702992 266.976
+" style="fill:none;stroke:#52616a;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.65;"/>
+   </g>
+   <g id="text_5">
+    <text style="fill:#246349;font-family:Times New Roman;font-size:7.7px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 25.546798, 87.200899)" x="25.546798" y="87.200899">PulmoRoute  20,628</text>
+   </g>
+   <g id="text_6">
+    <text style="fill:#52616a;font-family:Times New Roman;font-size:7.1px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 25.546798, 98.653753)" x="25.546798" y="98.653753">Chest CT training records</text>
+   </g>
+   <g id="text_7">
+    <text style="fill:#52616a;font-family:Times New Roman;font-size:7.7px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 25.546798, 121.906517)" x="25.546798" y="121.906517">Merlin  15,331</text>
+   </g>
+   <g id="text_8">
+    <text style="fill:#52616a;font-family:Times New Roman;font-size:7.1px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 25.546798, 133.359371)" x="25.546798" y="133.359371">Abdominopelvic CT training scans</text>
+   </g>
+   <g id="text_9">
+    <text style="fill:#52616a;font-family:Times New Roman;font-size:7.7px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 25.546798, 156.612135)" x="25.546798" y="156.612135">CT-CLIP / CT-RATE  25,692</text>
+   </g>
+   <g id="text_10">
+    <text style="fill:#52616a;font-family:Times New Roman;font-size:7.1px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 25.546798, 168.064989)" x="25.546798" y="168.064989">Chest CT exams · full dataset</text>
+   </g>
+   <g id="text_11">
+    <text style="fill:#52616a;font-family:Times New Roman;font-size:7.7px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 25.546798, 191.317753)" x="25.546798" y="191.317753">LCTfound  105,184</text>
+   </g>
+   <g id="text_12">
+    <text style="fill:#52616a;font-family:Times New Roman;font-size:7.1px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 25.546798, 202.770607)" x="25.546798" y="202.770607">Chest CT pretraining scans</text>
+   </g>
+   <g id="text_13">
+    <text style="fill:#52616a;font-family:Times New Roman;font-size:7.7px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 25.546798, 226.023371)" x="25.546798" y="226.023371">NeuroVFM  566,915</text>
+   </g>
+   <g id="text_14">
+    <text style="fill:#52616a;font-family:Times New Roman;font-size:7.1px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 25.546798, 237.476225)" x="25.546798" y="237.476225">Head/neck CT/MRI studies · incl. holdout</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 189.340157 235.548
+L 325.250079 235.548
+L 325.250079 109.836
+L 189.340157 109.836
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_4">
+     <g id="line2d_13">
+      <path clip-path="url(#p6755e4da24)" d="M 193.439529 235.548
+L 193.439529 109.836
+" style="fill:none;stroke:#e6ebed;stroke-linecap:square;stroke-width:0.55;"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use style="fill:#52616a;stroke:#52616a;stroke-width:0.65;" x="193.439529" xlink:href="#mb402f99bf0" y="235.548"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="fill:#52616a;font-family:Times New Roman;font-size:7.6px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 193.439529, 246.02525)" x="193.439529" y="246.02525">0</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_15">
+      <path clip-path="url(#p6755e4da24)" d="M 224.973153 235.548
+L 224.973153 109.836
+" style="fill:none;stroke:#e6ebed;stroke-linecap:square;stroke-width:0.55;"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use style="fill:#52616a;stroke:#52616a;stroke-width:0.65;" x="224.973153" xlink:href="#mb402f99bf0" y="235.548"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="fill:#52616a;font-family:Times New Roman;font-size:7.6px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 224.973153, 246.02525)" x="224.973153" y="246.02525">1</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_17">
+      <path clip-path="url(#p6755e4da24)" d="M 256.506777 235.548
+L 256.506777 109.836
+" style="fill:none;stroke:#e6ebed;stroke-linecap:square;stroke-width:0.55;"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use style="fill:#52616a;stroke:#52616a;stroke-width:0.65;" x="256.506777" xlink:href="#mb402f99bf0" y="235.548"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="fill:#52616a;font-family:Times New Roman;font-size:7.6px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 256.506777, 246.02525)" x="256.506777" y="246.02525">2</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_19">
+      <path clip-path="url(#p6755e4da24)" d="M 288.040402 235.548
+L 288.040402 109.836
+" style="fill:none;stroke:#e6ebed;stroke-linecap:square;stroke-width:0.55;"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use style="fill:#52616a;stroke:#52616a;stroke-width:0.65;" x="288.040402" xlink:href="#mb402f99bf0" y="235.548"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="fill:#52616a;font-family:Times New Roman;font-size:7.6px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 288.040402, 246.02525)" x="288.040402" y="246.02525">3</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_21">
+      <path clip-path="url(#p6755e4da24)" d="M 319.574026 235.548
+L 319.574026 109.836
+" style="fill:none;stroke:#e6ebed;stroke-linecap:square;stroke-width:0.55;"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use style="fill:#52616a;stroke:#52616a;stroke-width:0.65;" x="319.574026" xlink:href="#mb402f99bf0" y="235.548"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="fill:#52616a;font-family:Times New Roman;font-size:7.6px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 319.574026, 246.02525)" x="319.574026" y="246.02525">4</text>
+     </g>
+    </g>
+    <g id="text_20">
+     <text style="fill:#212a31;font-family:Times New Roman;font-size:8.2px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 257.295118, 257.444813)" x="257.295118" y="257.444813">Δ macro AUROC (pp)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="LineCollection_6">
+    <path clip-path="url(#p6755e4da24)" d="M 214.75894 147.03649
+L 264.781432 147.03649
+" style="fill:none;stroke:#765384;stroke-width:1.05;"/>
+   </g>
+   <g id="LineCollection_7">
+    <path clip-path="url(#p6755e4da24)" d="M 270.048757 211.175265
+L 311.702208 211.175265
+" style="fill:none;stroke:#3b6184;stroke-width:1.05;"/>
+   </g>
+   <g id="line2d_23">
+    <path clip-path="url(#p6755e4da24)" d="M 193.439529 235.548
+L 193.439529 109.836
+" style="fill:none;stroke:#a6afb3;stroke-linecap:square;stroke-width:0.75;"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 189.340157 235.548
+L 325.250079 235.548
+" style="fill:none;stroke:#52616a;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.65;"/>
+   </g>
+   <g id="text_21">
+    <text style="fill:#765384;font-family:Times New Roman;font-size:8.1px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 193.439529, 128.327621)" x="193.439529" y="128.327621">Merlin backbone</text>
+   </g>
+   <g id="text_22">
+    <text style="fill:#765384;font-family:Times New Roman;font-size:8.2px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:end;" transform="rotate(-0, 321.150708, 128.350035)" x="321.150708" y="128.350035">+1.48</text>
+   </g>
+   <g id="text_23">
+    <text style="fill:#3b6184;font-family:Times New Roman;font-size:8.1px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 193.439529, 192.466396)" x="193.439529" y="192.466396">CT-CLIP backbone</text>
+   </g>
+   <g id="text_24">
+    <text style="fill:#3b6184;font-family:Times New Roman;font-size:8.2px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:end;" transform="rotate(-0, 321.150708, 192.48881)" x="321.150708" y="192.48881">+3.09</text>
+   </g>
+   <g id="line2d_24">
+    <defs>
+     <path d="M -0 3.676955
+L 3.676955 0
+L 0 -3.676955
+L -3.676955 -0
+z
+" id="mf6ebd36007" style="stroke:#765384;stroke-linejoin:miter;stroke-width:0.8;"/>
+    </defs>
+    <g clip-path="url(#p6755e4da24)">
+     <use style="fill:#765384;stroke:#765384;stroke-linejoin:miter;stroke-width:0.8;" x="240.261706" xlink:href="#mf6ebd36007" y="147.03649"/>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <defs>
+     <path d="M -2.6 2.6
+L 2.6 2.6
+L 2.6 -2.6
+L -2.6 -2.6
+z
+" id="mf46d080ad1" style="stroke:#3b6184;stroke-linejoin:miter;stroke-width:0.8;"/>
+    </defs>
+    <g clip-path="url(#p6755e4da24)">
+     <use style="fill:#3b6184;stroke:#3b6184;stroke-linejoin:miter;stroke-width:0.8;" x="291.001928" xlink:href="#mf46d080ad1" y="211.175265"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_6">
+    <path clip-path="url(#pa12697e622)" d="M 341.331024 143.15292
+L 504.734173 143.15292
+L 504.734173 97.36308
+L 341.331024 97.36308
+z
+" style="fill:#edf2f0;"/>
+   </g>
+   <g id="patch_7">
+    <path clip-path="url(#pa12697e622)" d="M 341.331024 196.39692
+L 504.734173 196.39692
+L 504.734173 150.60708
+L 341.331024 150.60708
+z
+" style="fill:#f3f1f5;"/>
+   </g>
+   <g id="patch_8">
+    <path clip-path="url(#pa12697e622)" d="M 341.331024 249.64092
+L 504.734173 249.64092
+L 504.734173 203.85108
+L 341.331024 203.85108
+z
+" style="fill:#eff2f5;"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6"/>
+   <g id="text_25">
+    <text style="fill:#52616a;font-family:Times New Roman;font-size:7.4px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 363.390449, 90.089334)" x="363.390449" y="90.089334">CT records</text>
+   </g>
+   <g id="text_26">
+    <text style="fill:#52616a;font-family:Times New Roman;font-size:7.4px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 428.751709, 90.089334)" x="428.751709" y="90.089334">Readout</text>
+   </g>
+   <g id="text_27">
+    <text style="fill:#52616a;font-family:Times New Roman;font-size:7.4px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 490.844906, 90.089334)" x="490.844906" y="90.089334">Seeds</text>
+   </g>
+   <g id="text_28">
+    <text style="fill:#246349;font-family:Times New Roman;font-size:8.1px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 348.357359, 112.489619)" x="348.357359" y="112.489619">PulmoRoute</text>
+   </g>
+   <g id="text_29">
+    <text style="fill:#212a31;font-family:Times New Roman;font-size:7.7px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 363.390449, 134.620145)" x="363.390449" y="134.620145">20,628</text>
+   </g>
+   <g id="text_30">
+    <text style="fill:#212a31;font-family:Times New Roman;font-size:7.5px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 428.751709, 134.558035)" x="428.751709" y="134.558035">Query + NeuroCTA</text>
+   </g>
+   <g id="text_31">
+    <text style="fill:#212a31;font-family:Times New Roman;font-size:7.7px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 490.844906, 134.620145)" x="490.844906" y="134.620145">11</text>
+   </g>
+   <g id="text_32">
+    <text style="fill:#765384;font-family:Times New Roman;font-size:8.1px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 348.357359, 165.733619)" x="348.357359" y="165.733619">Merlin backbone</text>
+   </g>
+   <g id="text_33">
+    <text style="fill:#212a31;font-family:Times New Roman;font-size:7.7px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 363.390449, 187.864145)" x="363.390449" y="187.864145">20,628</text>
+   </g>
+   <g id="text_34">
+    <text style="fill:#212a31;font-family:Times New Roman;font-size:7.5px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 428.751709, 187.809067)" x="428.751709" y="187.809067">H1 logistic regression</text>
+   </g>
+   <g id="text_35">
+    <text style="fill:#212a31;font-family:Times New Roman;font-size:7.7px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 490.844906, 187.864145)" x="490.844906" y="187.864145">11</text>
+   </g>
+   <g id="text_36">
+    <text style="fill:#3b6184;font-family:Times New Roman;font-size:8.1px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 348.357359, 218.977619)" x="348.357359" y="218.977619">CT-CLIP backbone</text>
+   </g>
+   <g id="text_37">
+    <text style="fill:#212a31;font-family:Times New Roman;font-size:7.7px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 363.390449, 241.108145)" x="363.390449" y="241.108145">20,628</text>
+   </g>
+   <g id="text_38">
+    <text style="fill:#212a31;font-family:Times New Roman;font-size:7.5px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 428.751709, 241.053067)" x="428.751709" y="241.053067">H1 logistic regression</text>
+   </g>
+   <g id="text_39">
+    <text style="fill:#212a31;font-family:Times New Roman;font-size:7.7px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 490.844906, 241.108145)" x="490.844906" y="241.108145">11</text>
+   </g>
+  </g>
+  <g id="text_40">
+   <text style="fill:#212a31;font-family:Times New Roman;font-size:12.4px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 14.005984, 16.796594)" x="14.005984" y="16.796594">Training data and matched performance</text>
+  </g>
+  <g id="text_41">
+   <text style="fill:#212a31;font-family:Times New Roman;font-size:12px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 14.005984, 47.077687)" x="14.005984" y="47.077687">a</text>
+  </g>
+  <g id="text_42">
+   <text style="fill:#212a31;font-family:Times New Roman;font-size:9.5px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 28.530709, 46.517336)" x="28.530709" y="46.517336">Reported data scales</text>
+  </g>
+  <g id="text_43">
+   <text style="fill:#212a31;font-family:Times New Roman;font-size:12px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 187.265197, 47.077687)" x="187.265197" y="47.077687">b</text>
+  </g>
+  <g id="text_44">
+   <text style="fill:#212a31;font-family:Times New Roman;font-size:9.5px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 201.789921, 46.582648)" x="201.789921" y="46.582648">Matched AUROC gains</text>
+  </g>
+  <g id="text_45">
+   <text style="fill:#212a31;font-family:Times New Roman;font-size:12px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 340.812283, 47.077687)" x="340.812283" y="47.077687">c</text>
+  </g>
+  <g id="text_46">
+   <text style="fill:#212a31;font-family:Times New Roman;font-size:9.5px;font-stretch:normal;font-style:normal;font-weight:bold;text-anchor:start;" transform="rotate(-0, 355.337008, 46.517336)" x="355.337008" y="46.517336">Matched protocol</text>
+  </g>
+  <g id="text_47">
+   <text style="fill:#52616a;font-family:Times New Roman;font-size:7.5px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 189.340157, 87.661758)" x="189.340157" y="87.661758">PulmoRoute minus each backbone</text>
+  </g>
+  <g id="text_48">
+   <text style="fill:#52616a;font-family:Times New Roman;font-size:7.5px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 189.340157, 283.357758)" x="189.340157" y="283.357758">95% paired bootstrap CI</text>
+  </g>
+  <g id="text_49">
+   <text style="fill:#52616a;font-family:Times New Roman;font-size:7.2px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 189.340157, 295.597688)" x="189.340157" y="295.597688">1,871 viewed development patients</text>
+  </g>
+  <g id="text_50">
+   <text style="fill:#52616a;font-family:Times New Roman;font-size:7.7px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 343.924724, 274.976391)" x="343.924724" y="274.976391">Common CT-only JEPA objective</text>
+  </g>
+  <g id="text_51">
+   <text style="fill:#52616a;font-family:Times New Roman;font-size:7.3px;font-stretch:normal;font-style:normal;font-weight:normal;text-anchor:start;" transform="rotate(-0, 343.924724, 289.782867)" x="343.924724" y="289.782867">CT-RATE · 17,089 source patient groups</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p57a4769d4c">
+   <rect height="185.328" width="147.840945" x="23.862047" y="81.648"/>
+  </clipPath>
+  <clipPath id="p6755e4da24">
+   <rect height="125.712" width="135.909921" x="189.340157" y="109.836"/>
+  </clipPath>
+  <clipPath id="pa12697e622">
+   <rect height="159.732" width="163.40315" x="341.331024" y="93.636"/>
+  </clipPath>
+ </defs>
+</svg>

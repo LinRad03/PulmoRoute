@@ -1,44 +1,95 @@
 # PulmoRoute
 
-This repository contains the four-expert PulmoRoute implementation for 18 report-derived chest CT labels. The four randomly initialized experts use 3D Mamba-UNet (E0), 3D multiscale (E1), 3D FPN (E2), and axial-slice YOLO11n (E3). Each encoder is pretrained with a shared CT-only JEPA objective. The M2_FULL classifier combines aligned features from frozen EMA encoders at 256 physical-space queries.
+PulmoRoute is a four-expert model for classifying 18 report-derived findings in chest CT. A query-level gate combines features from four frozen encoders at 256 aligned positions in physical CT space. The encoders start from random initialization and learn with a shared CT-only joint-embedding predictive architecture (JEPA) objective.
 
-The code includes raw-HU view construction, encoder and fusion fitting, frozen classification, official CT-RATE index selection, masked macro and per-label scoring, seed-paired intervals, and axial query contribution rendering. Exact manuscript reruns additionally require authorized CT-RATE inputs, original split and training manifests, and the registered frozen checkpoints and feature standardizers.
+[Manuscript figures and source tables](docs/manuscript/README.md) · [CT-RATE dataset](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE) · [Official validation inputs](examples/CT_RATE_INPUTS.md) · [Training guide](TRAINING.md)
 
-## Install
+[![Figure 3 shows expert combinations, development AUROC, parameter counts, and raw-CT runtime.](docs/manuscript/figures/fig3-expert-count-and-cost.png)](docs/manuscript/figures/fig3-expert-count-and-cost.svg)
 
-Use Python 3.10 and install PyTorch for your CUDA runtime before installing the package. The accepted inference runtime used PyTorch 2.5.1 with CUDA 12.4, MONAI 1.6.0, Mamba 2.2.4, and Ultralytics 8.4.208 at the revision listed in the [third-party notices](THIRD_PARTY_NOTICES.md).
+*Figure 3. Expert-count ablation on the viewed CT-RATE development cohort, with separate raw-CT timing measurements.*
+
+## Model
+
+| Expert | Encoder |
+| --- | --- |
+| A / E0 | 3D Mamba-UNet |
+| B / E1 | 3D multiscale |
+| C / E2 | 3D feature pyramid network |
+| D / E3 | Axial-slice YOLO11n |
+
+Preprocessing produces one global CT view and 16 local views in RAS coordinates. Each frozen encoder supplies 64 global queries and 12 queries per local view. The classifier, `M2_FULL`, combines the experts at each valid query and pools the fused features with a class-specific NeuroCTA readout.
+
+## Data and reported results
+
+| Study stage | Cohort | Data role |
+| --- | --- | --- |
+| Encoder pretraining | 20,628 CT-RATE training records from 17,089 source patient groups | CT intensities and spatial coordinates |
+| Classification head fitting | Registered CT-RATE training split | Frozen encoder features and 18 report-derived targets |
+| Development experiments | 1,871 previously viewed CT-RATE patients, one index CT each | Encoder and readout comparisons, expert-count ablation, spatial correspondence |
+| Official CT-RATE validation | 1,304 patients, one index CT each from the official validation split | Frozen 18-target evaluation |
+| Exploratory bulla evaluation | Separate in-house test cohort of 80 patients, with 31 positives and 88 valid 2D reference boxes | Few-shot classification and patient-averaged 2D containment |
+
+The official validation selects the first eligible volume by filename within each patient after applying the publisher's non-chest exclusions. The run used the corrected `dataset/valid_fixed` image tree at revision `7d13bc33e987314ed0fbf285ae324fbcab6c99b3`. See the [publisher dataset card and access terms](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE), [validation label viewer](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE/viewer/labels/validation), and [CT-RATE paper](https://www.nature.com/articles/s41551-025-01599-y). The in-house bulla cohort is access-controlled.
+
+### Official validation
+
+M2_FULL was evaluated across 11 frozen repeats (seeds 40, 45, …, 90). Macro scores give all 18 targets equal weight. Average precision (AP) is the stepwise precision–recall summary reported as AUPRC in the manuscript.
+
+| Macro metric | Mean | 95% seed-repeat interval |
+| --- | ---: | ---: |
+| AUROC | 0.7395 | 0.7361–0.7427 |
+| AP (AUPRC) | 0.3758 | 0.3709–0.3809 |
+| F1 at probability 0.50 | 0.4099 | 0.4064–0.4133 |
+
+These intervals describe variation across seeds conditional on the fixed cohort. Download the [macro summary](docs/manuscript/results/ct-rate-validation/macro_summary.csv), [per-label summary](docs/manuscript/results/ct-rate-validation/per_label_summary.csv), or [matched-control comparison](docs/manuscript/results/ct-rate-validation/matched_controls_macro.csv).
+
+## Installation
+
+Use Python 3.10. For a CPU smoke test, install the package and run the synthetic test suite.
 
 ```bash
 python -m pip install -e '.[test]'
 CUDA_VISIBLE_DEVICES='' python -m pytest -q
 ```
 
-CT preparation, scoring and attribution rendering support CPU. The E0–E3 training and frozen feature paths require BF16-capable CUDA and the matching encoder dependencies listed in the third-party notices. Install these separately according to upstream instructions and terms. Use a designated CUDA device.
+Input preparation, scoring, and contribution rendering support CPU. Frozen encoder inference and encoder training require a BF16-capable CUDA GPU. The reference Linux environment used PyTorch 2.5.1 with CUDA 12.4.
 
-## Frozen CT-RATE evaluation
+```bash
+python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+python -m pip install -e .
+python -m pip install --no-deps monai==1.6.0
+```
 
-Prepare access-approved, local publisher files through the [CT-RATE input procedure](examples/CT_RATE_INPUTS.md). It verifies the publisher's validation record set and selects the first eligible volume by filename for each of 1,304 patients. The prediction and scoring stages consume the same case and label index.
+For the reference environment, the last command preserves the pinned PyTorch version because MONAI 1.6.0 package metadata requires PyTorch 2.8 or newer. The encoder paths also require Mamba 2.2.4 and its compatible CUDA dependencies, plus Ultralytics 8.4.208 at the revision listed in the [third-party notices](THIRD_PARTY_NOTICES.md). Follow the corresponding upstream installation and licensing instructions.
 
-Use a local copy of [the asset-manifest example](examples/assets.example.json) and replace paths and hashes with your trusted artifacts. Paths resolve relative to that manifest. Each seed requires four EMA checkpoints, four train-only standardizers, and its fitted M2_FULL checkpoint. The loader validates SHA-256 before deserializing. PyTorch checkpoints can contain executable pickle data. Use only checkpoints from a trusted source.
+## Reproduce a frozen evaluation
+
+1. Obtain authorized CT-RATE access and prepare `cases.csv` and `reference.npz` using the [input procedure](examples/CT_RATE_INPUTS.md).
+2. Copy the [asset example](examples/assets.example.json) to `local/assets.json`. Populate the paths and SHA-256 digests for the four encoder EMA checkpoints, four train-only feature standardizers, and the fitted M2_FULL head for seed 40. Use trusted checkpoints and resolve relative paths from the asset manifest.
+3. Run on one designated CUDA device. Use new output paths for each run.
 
 ```bash
 python -m pulmoroute.inference --cases local/inputs/cases.csv \
-  --assets local/assets.json --output local/predictions --device cuda:0
+  --assets local/assets.json --output local/predictions --device cuda:0 --seeds 40
 
 python -m pulmoroute.scoring --reference local/inputs/reference.npz \
-  --predictions-dir local/predictions --output local/scores
+  --predictions-dir local/predictions --output local/scores --seeds 40
 ```
 
-The default seeds are 40, 45, …, 90. Use `--seeds` in both commands for an explicit subset. The scorer reports per-label and macro AUROC, average precision (AP, also called AUPRC in the study), and F1 with the fixed probability threshold 0.50. For a matched second set of predictions, supply `--compare-dir` and `--compare-model`. The resulting intervals summarize variation across paired seeds on the fixed set of cases.
+The example covers one seed and yields point estimates. For the reported seed-repeat results, register the assets for all 11 seeds and request the full seed set in both commands. The scorer writes macro and per-label tables. A second frozen prediction directory supplied with `--compare-dir` and `--compare-model` adds paired seed contrasts.
 
-## Train and render
+The repository includes aggregate results and manuscript figure files. Reproducing the historical scores requires the original fitted assets and authorized data. The [training guide](TRAINING.md) describes how to prepare views and frozen feature caches, train the four encoders, and fit the fusion head independently.
 
-See [TRAINING.md](TRAINING.md) for the CT view and feature caches, encoder and M2_FULL training, and checkpoint recovery.
+## Render an axial contribution map
 
-For an authorized case, run frozen inference with `--case-id`, a single `--seeds` value, and `--attribution-label` from the 18 frozen targets to save `attribution.npz` in a dedicated private output directory. Render with
+On an authorized local case, add `--case-id`, a single `--seeds` value, and `--attribution-label` with one of the [18 target names](pulmoroute/constants.py) to the inference command. Use a dedicated private directory for the attribution archive and image.
 
 ```bash
 python -m pulmoroute.attribution local/case/attribution.npz local/case/overlay.png
 ```
 
-The renderer selects the brighter axial plane in native RAS space and keeps the original field of view. The blue-to-red scale shows lower-to-higher positive contributions to the selected classification logit. It uses up to ten valid positive queries, a display floor of 0.02, gamma 0.5, and maximum opacity 0.72. The display floor is independent of the F1 threshold. The heatmap describes case-classification support at the query scale. Keep the evidence archive, predictions, and images in an authorized local directory.
+The renderer selects a native RAS axial plane using the estimated peak contribution. Blue and red mark lower and higher positive contributions to the case logit. The display uses up to ten valid positive queries and a floor of 0.02. The independent F1 classification threshold is 0.50. The overlay represents query-level classification support. Keep the attribution archive local because it contains the native CT.
+
+## License and citation
+
+The [MIT License](LICENSE) covers the PulmoRoute source. Datasets and dependencies have their own terms. If you use CT-RATE, cite the [publisher paper](https://www.nature.com/articles/s41551-025-01599-y) and follow the [dataset terms](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE). Cite the repository URL and used commit when referring to this code.

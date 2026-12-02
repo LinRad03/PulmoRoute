@@ -1,0 +1,22 @@
+model,stage,budget,evaluation_split,n,positive,negative,encoder_seed,head_seed,data_repeats,fit_patients,calibration_patients,AUPRC,AUPRC_sampling_SD,AUPRC_CI95_low,AUPRC_CI95_high,scope
+E0,S2,20,test,80,31,49,70,9001,5,16,4,0.3823994656070287,0.0334544210553312,0.3378870342872958,0.494367997639085,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+E1,S2,20,test,80,31,49,70,9001,5,16,4,0.3605289308539312,0.0047909454319026,0.3134020248635863,0.4735386034635262,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+E2,S2,20,test,80,31,49,70,9001,5,16,4,0.4330541327195907,0.0119026843259496,0.3679905045906786,0.5637079795079122,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+E3,S2,20,test,80,31,49,70,9001,5,16,4,0.3807866218828533,0.0242480038199961,0.3235789109960651,0.4943684332448659,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+M2,S2,20,test,80,31,49,70,9001,5,16,4,0.3917480839794788,0.027852174141214,0.3393257097753601,0.4929207696866816,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+COLIPRI,S2,20,test,80,31,49,70,9001,5,16,4,0.4474132112819019,0.06874305363897221,0.4167424873730124,0.5137012430778726,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+DALE_CT,S2,20,test,80,31,49,70,9001,5,16,4,0.4502067678892985,0.0264801353309562,0.424129121218557,0.5297316239329652,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+E0,S2,40,test,80,31,49,70,9001,5,32,8,0.3633798194560134,0.016517898527697,0.3108540594701359,0.4869103866794188,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+E1,S2,40,test,80,31,49,70,9001,5,32,8,0.3634319895601958,0.007321161772961,0.3136833375020366,0.4805605229420649,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+E2,S2,40,test,80,31,49,70,9001,5,32,8,0.4283266000273146,0.0125611638799788,0.3580641845584562,0.5711349987704625,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+E3,S2,40,test,80,31,49,70,9001,5,32,8,0.3868424289010815,0.0136700025027739,0.35133308876063,0.4749689995386699,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+M2,S2,40,test,80,31,49,70,9001,5,32,8,0.3845059230419545,0.0261912900593239,0.3395520734171427,0.4874480038069515,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+COLIPRI,S2,40,test,80,31,49,70,9001,5,32,8,0.4216951203170964,0.0547306792893709,0.3861909797918307,0.5007155790093915,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+DALE_CT,S2,40,test,80,31,49,70,9001,5,32,8,0.4760856468683343,0.07867094590619431,0.4312575033392695,0.5635603402916647,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+E0,S2,80,test,80,31,49,70,9001,5,64,16,0.3795010985257202,0.0401352075843107,0.3258016046417503,0.4993899565076947,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+E1,S2,80,test,80,31,49,70,9001,5,64,16,0.3631565722939799,0.0118415030537749,0.3165024755663622,0.474729025002839,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+E2,S2,80,test,80,31,49,70,9001,5,64,16,0.431161234778378,0.0060520553438184,0.3660244401494552,0.5485112966759617,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+E3,S2,80,test,80,31,49,70,9001,5,64,16,0.3775311926383317,0.009259413070648001,0.3286216434179673,0.4956412176735011,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+M2,S2,80,test,80,31,49,70,9001,5,64,16,0.3774272030653364,0.0148524341987745,0.3275196042006451,0.4904150874546881,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+COLIPRI,S2,80,test,80,31,49,70,9001,5,64,16,0.4358260676428797,0.0480554453041315,0.3893676519655383,0.5283395967229549,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate
+DALE_CT,S2,80,test,80,31,49,70,9001,5,64,16,0.4698586208845093,0.0495651120473454,0.4156900728641807,0.572246979867282,conditional patient bootstrap on five frozen overlapping episodes; repetition SD separate

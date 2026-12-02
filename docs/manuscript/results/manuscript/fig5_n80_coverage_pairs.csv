@@ -1,0 +1,5 @@
+track,left,right,stage,budget,split,metric,effect,CI95_low,CI95_high,patients,scope
+fewshot_v2,M2,E0,S2,80,test,discrete2Dcontainment,0.1057402812241521,0.0387903225806451,0.1827063688999172,31,conditional patient paired; exploratory; train results in-sample
+fewshot_v2,M2,E1,S2,80,test,discrete2Dcontainment,-0.0037468982630273,-0.0404139784946236,0.0365591397849462,31,conditional patient paired; exploratory; train results in-sample
+fewshot_v2,M2,E2,S2,80,test,discrete2Dcontainment,0.1361290322580645,0.06494623655913979,0.2162446236559138,31,conditional patient paired; exploratory; train results in-sample
+fewshot_v2,M2,E3,S2,80,test,discrete2Dcontainment,-0.0512820512820513,-0.1711745244003308,0.0610835401157981,31,conditional patient paired; exploratory; train results in-sample

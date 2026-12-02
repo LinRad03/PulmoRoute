@@ -1,0 +1,5 @@
+study,count,unit,modality,anatomical_scope,dataset_scope,plot_scope,source_url
+Merlin,15331,CT scans,CT,Abdomen and pelvis,Paired training CT scans,Abdominopelvic CT training scans,https://www.nature.com/articles/s41586-026-10181-8
+CT-CLIP / CT-RATE,25692,CT exams,CT,Chest,Full CT-RATE dataset before additional reconstructions,Chest CT exams · full dataset,https://www.nature.com/articles/s41551-025-01599-y
+LCTfound,105184,CT scans,CT,Chest,LungCT-28M pretraining cohort,Chest CT pretraining scans,https://www.nature.com/articles/s41467-025-66620-z
+NeuroVFM,566915,studies,CT and MRI,Head and neck,Full cohort including the temporal holdout; 290934 CT and 275981 MRI studies,Head/neck CT/MRI studies · incl. holdout,https://www.nature.com/articles/s41591-026-04497-1
