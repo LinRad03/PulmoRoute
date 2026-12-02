@@ -1,0 +1,53 @@
+{
+  "model": "M2_FULL",
+  "seeds": {
+    "40": {
+      "fusion": {
+        "path": "checkpoints/M2_FULL_s40/last.pt",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "encoders": {
+        "E0": {
+          "checkpoint": {
+            "path": "checkpoints/E0_s40/latest.pt",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "normalization": {
+            "path": "checkpoints/M2_FULL_s40/normalization/E0_s40.npz",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "E1": {
+          "checkpoint": {
+            "path": "checkpoints/E1_s40/latest.pt",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "normalization": {
+            "path": "checkpoints/M2_FULL_s40/normalization/E1_s40.npz",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "E2": {
+          "checkpoint": {
+            "path": "checkpoints/E2_s40/latest.pt",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "normalization": {
+            "path": "checkpoints/M2_FULL_s40/normalization/E2_s40.npz",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "E3": {
+          "checkpoint": {
+            "path": "checkpoints/E3_s40/latest.pt",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "normalization": {
+            "path": "checkpoints/M2_FULL_s40/normalization/E3_s40.npz",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        }
+      }
+    }
+  }
+}
