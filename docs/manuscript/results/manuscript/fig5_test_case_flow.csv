@@ -1,2 +1,0 @@
-role,images,patients,positive,negative,uncertain,source_boxes,valid_boxes,incomplete_positive,box_exhaustiveness,evaluation
-test,80,80,31,49,0,88,88,2,UNKNOWN,previously viewed exploratory

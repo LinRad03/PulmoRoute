@@ -1,5 +1,0 @@
-arm,metric,mean,seed_SD,CI95_low,CI95_high,valid_draws,patients,seeds,labels,threshold,scope,readout,condition
-TRUE_QUERY_GATE,AUROC,0.7264389482353638,0.0047277906821894,0.717850554034834,0.7350522679856646,10000,1871,11,18,,viewed development and report-derived targets,Query,Aligned
-PERM_QUERY_GATE,AUROC,0.7118430236736402,0.0116753196640129,0.7006180602739358,0.7221983060493007,10000,1871,11,18,,viewed development and report-derived targets,Query,Permuted
-TRUE_CASE_BROADCAST,AUROC,0.7277449684764317,0.0046762729125831,0.7188123706379285,0.7366978019551951,10000,1871,11,18,,viewed development and report-derived targets,Case broadcast,Aligned
-PERM_CASE_BROADCAST,AUROC,0.7200009545392395,0.004679457692054,0.7108470903818203,0.7291487578962694,10000,1871,11,18,,viewed development and report-derived targets,Case broadcast,Permuted
