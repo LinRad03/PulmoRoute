@@ -2,7 +2,7 @@
 
 PulmoRoute is a four-expert model for classifying 18 report-derived findings in chest CT. A query-level gate combines features from four frozen encoders at 256 aligned positions in physical CT space. The encoders start from random initialization and learn with a shared CT-only joint-embedding predictive architecture (JEPA) objective.
 
-[Manuscript figures and source tables](docs/manuscript/README.md) · [CT-RATE dataset](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE) · [Official validation inputs](examples/CT_RATE_INPUTS.md) · [Training guide](TRAINING.md)
+[Manuscript figures](docs/manuscript/README.md) · [CT-RATE dataset](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE) · [Official validation inputs](examples/CT_RATE_INPUTS.md) · [Training guide](TRAINING.md)
 
 ![PulmoRoute architecture showing multi-view CT encoder pretraining and spatial expert fusion for classification.](docs/manuscript/figures/fig2-pulmoroute-architecture.png)
 
@@ -19,15 +19,7 @@ PulmoRoute is a four-expert model for classifying 18 report-derived findings in 
 
 Preprocessing produces one global CT view and 16 local views in RAS coordinates. Each frozen encoder supplies 64 global queries and 12 queries per local view. The classifier, `M2_FULL`, combines the experts at each valid query and pools the fused features with a class-specific NeuroCTA readout.
 
-## Data and reported results
-
-| Study stage | Cohort | Data role |
-| --- | --- | --- |
-| Encoder pretraining | 20,628 CT-RATE training records from 17,089 source patient groups | CT intensities and spatial coordinates |
-| Classification head fitting | Registered CT-RATE training split | Frozen encoder features and 18 report-derived targets |
-| Development experiments | 1,871 previously viewed CT-RATE patients, one index CT each | Encoder and readout comparisons, expert-count ablation, spatial correspondence |
-| Official CT-RATE validation | 1,304 patients, one index CT each from the official validation split | Frozen 18-target evaluation |
-| Exploratory bulla evaluation | Separate in-house test cohort of 80 patients, with 31 positives and 88 valid 2D reference boxes | Few-shot classification and patient-averaged 2D containment |
+## Data and evaluation
 
 The official validation selects the first eligible volume by filename within each patient after applying the publisher's non-chest exclusions. The run used the corrected `dataset/valid_fixed` image tree at revision `7d13bc33e987314ed0fbf285ae324fbcab6c99b3`. See the [publisher dataset card and access terms](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE), [validation label viewer](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE/viewer/labels/validation), and [CT-RATE paper](https://www.nature.com/articles/s41551-025-01599-y). The in-house bulla cohort is access-controlled.
 
@@ -35,13 +27,6 @@ The official validation selects the first eligible volume by filename within eac
 
 M2_FULL was evaluated across 11 frozen repeats (seeds 40, 45, …, 90). Macro scores give all 18 targets equal weight. Average precision (AP) is the stepwise precision–recall summary reported as AUPRC in the manuscript.
 
-| Macro metric | Mean | 95% seed-repeat interval |
-| --- | ---: | ---: |
-| AUROC | 0.7395 | 0.7361–0.7427 |
-| AP (AUPRC) | 0.3758 | 0.3709–0.3809 |
-| F1 at probability 0.50 | 0.4099 | 0.4064–0.4133 |
-
-These intervals describe variation across seeds conditional on the fixed cohort. Download the [macro summary](docs/manuscript/results/ct-rate-validation/macro_summary.csv), [per-label summary](docs/manuscript/results/ct-rate-validation/per_label_summary.csv), or [matched-control comparison](docs/manuscript/results/ct-rate-validation/matched_controls_macro.csv).
 
 ## Installation
 
@@ -78,7 +63,7 @@ python -m pulmoroute.scoring --reference local/inputs/reference.npz \
 
 The example covers one seed and yields point estimates. For the reported seed-repeat results, register the assets for all 11 seeds and request the full seed set in both commands. The scorer writes macro and per-label tables. A second frozen prediction directory supplied with `--compare-dir` and `--compare-model` adds paired seed contrasts.
 
-The repository includes aggregate results and manuscript figure files. Reproducing the historical scores requires the original fitted assets and authorized data. The [training guide](TRAINING.md) describes how to prepare views and frozen feature caches, train the four encoders, and fit the fusion head independently.
+Reproducing the historical scores requires the original fitted assets and authorized data. The [training guide](TRAINING.md) describes how to prepare views and frozen feature caches, train the four encoders, and fit the fusion head independently.
 
 ## Render an axial contribution map
 
