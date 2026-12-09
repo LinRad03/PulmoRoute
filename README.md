@@ -5,7 +5,10 @@ PulmoRoute is a four-expert model for classifying 18 report-derived findings in 
 [Manuscript figures and source tables](docs/manuscript/README.md) · [CT-RATE dataset](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE) · [Official validation inputs](examples/CT_RATE_INPUTS.md) · [Training guide](TRAINING.md)
 
 ![PulmoRoute architecture showing multi-view CT encoder pretraining and spatial expert fusion for classification.](docs/manuscript/figures/fig2-pulmoroute-architecture.png)
-**Figure 2. PulmoRoute architecture for classifying 18 chest CT findings. Panel A shows multi-view JEPA pretraining. Panel B shows query-level expert fusion and case-level classification.*## Model
+
+*Figure 2. PulmoRoute architecture for classifying 18 chest CT findings. Panel A shows multi-view JEPA pretraining. Panel B shows query-level expert fusion and case-level classification.*
+
+## Model
 
 | Expert | Encoder |
 | --- | --- |
